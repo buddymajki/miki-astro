@@ -1,5 +1,5 @@
 window.MIKI_LIBRARY = {
- "generated": "2026-12-23T12:12:57",
+ "generated": "2026-12-23T12:18:32",
  "mediaDir": "DONE",
  "stats": {
   "objects": 57,
@@ -2470,13 +2470,13 @@ window.MIKI_LIBRARY = {
    "count": 3,
    "bytes": 8223595,
    "latest": "2026-12-23T12:07",
-   "cover": "thumbs/6e58a5c439895874_t.webp",
+   "cover": "thumbs/f80b2699b9cfa730_t.webp",
    "accent": "#c6716d",
    "blur": "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABcQERQRDhcUEhQaGBcbIjklIh8fIkYyNSk5UkhXVVFIUE5bZoNvW2F8Yk5QcptzfIeLkpSSWG2grJ+OqoOPko3/2wBDARgaGiIeIkMlJUONXlBejY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY3/wAARCAAkABQDASIAAhEBAxEB/8QAHwAAAQUBAQEBAQEAAAAAAAAAAAECAwQFBgcICQoL/8QAtRAAAgEDAwIEAwUFBAQAAAF9AQIDAAQRBRIhMUEGE1FhByJxFDKBkaEII0KxwRVS0fAkM2JyggkKFhcYGRolJicoKSo0NTY3ODk6Q0RFRkdISUpTVFVWV1hZWmNkZWZnaGlqc3R1dnd4eXqDhIWGh4iJipKTlJWWl5iZmqKjpKWmp6ipqrKztLW2t7i5usLDxMXGx8jJytLT1NXW19jZ2uHi4+Tl5ufo6erx8vP09fb3+Pn6/8QAHwEAAwEBAQEBAQEBAQAAAAAAAAECAwQFBgcICQoL/8QAtREAAgECBAQDBAcFBAQAAQJ3AAECAxEEBSExBhJBUQdhcRMiMoEIFEKRobHBCSMzUvAVYnLRChYkNOEl8RcYGRomJygpKjU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6goOEhYaHiImKkpOUlZaXmJmaoqOkpaanqKmqsrO0tba3uLm6wsPExcbHyMnK0tPU1dbX2Nna4uPk5ebn6Onq8vP09fb3+Pn6/9oADAMBAAIRAxEAPwDmqKcuNwzTpcFvlXFAxooptFAiW3CGVd3TNaV5Jbum2JNpxWR0PFPMrH2pNFxlZWEI5NFJmimSBpKKKBAKKKKAP//Z",
    "items": [
     {
-     "file": "DONE/M42_drizzle2x_wizardstack_1192x30sec_final1.png",
-     "name": "M42_drizzle2x_wizardstack_1192x30sec_final1.png",
+     "file": "DONE/M42_drizzle2x_wizardstack_1192x10sec_final1.png",
+     "name": "M42_drizzle2x_wizardstack_1192x10sec_final1.png",
      "label": "drizzle2x wizardstack final1",
      "kind": "image",
      "bytes": 3195424,
@@ -2487,26 +2487,24 @@ window.MIKI_LIBRARY = {
        "en": "Kriens-Obernau (LU), Switzerland"
       },
       "bortle": "5–6",
-      "frames": 1192,
-      "exposure": 30.0,
-      "total": 35760.0,
       "telescope": "ZWO Seestar S30 Pro",
-      "filter": "LP",
       "gain": 200,
-      "date": "2026-12-21",
       "focal": 160,
+      "frames": 1192,
+      "exposure": 10.0,
+      "total": 11920.0,
       "source": "filename"
      },
      "w": 1439,
      "h": 2558,
      "accent": "#c6716d",
      "blur": "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABcQERQRDhcUEhQaGBcbIjklIh8fIkYyNSk5UkhXVVFIUE5bZoNvW2F8Yk5QcptzfIeLkpSSWG2grJ+OqoOPko3/2wBDARgaGiIeIkMlJUONXlBejY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY3/wAARCAAkABQDASIAAhEBAxEB/8QAHwAAAQUBAQEBAQEAAAAAAAAAAAECAwQFBgcICQoL/8QAtRAAAgEDAwIEAwUFBAQAAAF9AQIDAAQRBRIhMUEGE1FhByJxFDKBkaEII0KxwRVS0fAkM2JyggkKFhcYGRolJicoKSo0NTY3ODk6Q0RFRkdISUpTVFVWV1hZWmNkZWZnaGlqc3R1dnd4eXqDhIWGh4iJipKTlJWWl5iZmqKjpKWmp6ipqrKztLW2t7i5usLDxMXGx8jJytLT1NXW19jZ2uHi4+Tl5ufo6erx8vP09fb3+Pn6/8QAHwEAAwEBAQEBAQEBAQAAAAAAAAECAwQFBgcICQoL/8QAtREAAgECBAQDBAcFBAQAAQJ3AAECAxEEBSExBhJBUQdhcRMiMoEIFEKRobHBCSMzUvAVYnLRChYkNOEl8RcYGRomJygpKjU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6goOEhYaHiImKkpOUlZaXmJmaoqOkpaanqKmqsrO0tba3uLm6wsPExcbHyMnK0tPU1dbX2Nna4uPk5ebn6Onq8vP09fb3+Pn6/9oADAMBAAIRAxEAPwDmqKcuNwzTpcFvlXFAxooptFAiW3CGVd3TNaV5Jbum2JNpxWR0PFPMrH2pNFxlZWEI5NFJmimSBpKKKBAKKKKAP//Z",
-     "thumb": "thumbs/6e58a5c439895874_t.webp",
-     "preview": "thumbs/6e58a5c439895874_p.webp"
+     "thumb": "thumbs/f80b2699b9cfa730_t.webp",
+     "preview": "thumbs/f80b2699b9cfa730_p.webp"
     },
     {
-     "file": "DONE/M42_drizzle2x_wizardstack_1192x30sec_final2.png",
-     "name": "M42_drizzle2x_wizardstack_1192x30sec_final2.png",
+     "file": "DONE/M42_drizzle2x_wizardstack_1192x10sec_final2.png",
+     "name": "M42_drizzle2x_wizardstack_1192x10sec_final2.png",
      "label": "drizzle2x wizardstack final2",
      "kind": "image",
      "bytes": 1749784,
@@ -2517,26 +2515,24 @@ window.MIKI_LIBRARY = {
        "en": "Kriens-Obernau (LU), Switzerland"
       },
       "bortle": "5–6",
-      "frames": 1192,
-      "exposure": 30.0,
-      "total": 35760.0,
       "telescope": "ZWO Seestar S30 Pro",
-      "filter": "LP",
       "gain": 200,
-      "date": "2026-12-21",
       "focal": 160,
+      "frames": 1192,
+      "exposure": 10.0,
+      "total": 11920.0,
       "source": "filename"
      },
      "w": 1438,
      "h": 1438,
      "accent": "#c6706d",
      "blur": "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABcQERQRDhcUEhQaGBcbIjklIh8fIkYyNSk5UkhXVVFIUE5bZoNvW2F8Yk5QcptzfIeLkpSSWG2grJ+OqoOPko3/2wBDARgaGiIeIkMlJUONXlBejY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY3/wAARCAAUABQDASIAAhEBAxEB/8QAHwAAAQUBAQEBAQEAAAAAAAAAAAECAwQFBgcICQoL/8QAtRAAAgEDAwIEAwUFBAQAAAF9AQIDAAQRBRIhMUEGE1FhByJxFDKBkaEII0KxwRVS0fAkM2JyggkKFhcYGRolJicoKSo0NTY3ODk6Q0RFRkdISUpTVFVWV1hZWmNkZWZnaGlqc3R1dnd4eXqDhIWGh4iJipKTlJWWl5iZmqKjpKWmp6ipqrKztLW2t7i5usLDxMXGx8jJytLT1NXW19jZ2uHi4+Tl5ufo6erx8vP09fb3+Pn6/8QAHwEAAwEBAQEBAQEBAQAAAAAAAAECAwQFBgcICQoL/8QAtREAAgECBAQDBAcFBAQAAQJ3AAECAxEEBSExBhJBUQdhcRMiMoEIFEKRobHBCSMzUvAVYnLRChYkNOEl8RcYGRomJygpKjU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6goOEhYaHiImKkpOUlZaXmJmaoqOkpaanqKmqsrO0tba3uLm6wsPExcbHyMnK0tPU1dbX2Nna4uPk5ebn6Onq8vP09fb3+Pn6/9oADAMBAAIRAxEAPwDnFxuFPlyzcJii32+au7pmtK8uIZV2xoF47Umy1G6MiinEcmimTYb0p7Oxxz2oooEMzRRRQB//2Q==",
-     "thumb": "thumbs/1b02eeafcf0c70d6_t.webp",
-     "preview": "thumbs/1b02eeafcf0c70d6_p.webp"
+     "thumb": "thumbs/3f5cd68330f4b6d9_t.webp",
+     "preview": "thumbs/3f5cd68330f4b6d9_p.webp"
     },
     {
-     "file": "DONE/M42_drizzle2x_wizardstack_1192x30sec_LABEL1.png",
-     "name": "M42_drizzle2x_wizardstack_1192x30sec_LABEL1.png",
+     "file": "DONE/M42_drizzle2x_wizardstack_1192x10sec_LABEL1.png",
+     "name": "M42_drizzle2x_wizardstack_1192x10sec_LABEL1.png",
      "label": "drizzle2x wizardstack LABEL1",
      "kind": "image",
      "bytes": 3278387,
@@ -2547,22 +2543,20 @@ window.MIKI_LIBRARY = {
        "en": "Kriens-Obernau (LU), Switzerland"
       },
       "bortle": "5–6",
-      "frames": 1192,
-      "exposure": 30.0,
-      "total": 35760.0,
       "telescope": "ZWO Seestar S30 Pro",
-      "filter": "LP",
       "gain": 200,
-      "date": "2026-12-21",
       "focal": 160,
+      "frames": 1192,
+      "exposure": 10.0,
+      "total": 11920.0,
       "source": "filename"
      },
      "w": 1439,
      "h": 2558,
      "accent": "#c6756d",
      "blur": "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABcQERQRDhcUEhQaGBcbIjklIh8fIkYyNSk5UkhXVVFIUE5bZoNvW2F8Yk5QcptzfIeLkpSSWG2grJ+OqoOPko3/2wBDARgaGiIeIkMlJUONXlBejY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY3/wAARCAAkABQDASIAAhEBAxEB/8QAHwAAAQUBAQEBAQEAAAAAAAAAAAECAwQFBgcICQoL/8QAtRAAAgEDAwIEAwUFBAQAAAF9AQIDAAQRBRIhMUEGE1FhByJxFDKBkaEII0KxwRVS0fAkM2JyggkKFhcYGRolJicoKSo0NTY3ODk6Q0RFRkdISUpTVFVWV1hZWmNkZWZnaGlqc3R1dnd4eXqDhIWGh4iJipKTlJWWl5iZmqKjpKWmp6ipqrKztLW2t7i5usLDxMXGx8jJytLT1NXW19jZ2uHi4+Tl5ufo6erx8vP09fb3+Pn6/8QAHwEAAwEBAQEBAQEBAQAAAAAAAAECAwQFBgcICQoL/8QAtREAAgECBAQDBAcFBAQAAQJ3AAECAxEEBSExBhJBUQdhcRMiMoEIFEKRobHBCSMzUvAVYnLRChYkNOEl8RcYGRomJygpKjU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6goOEhYaHiImKkpOUlZaXmJmaoqOkpaanqKmqsrO0tba3uLm6wsPExcbHyMnK0tPU1dbX2Nna4uPk5ebn6Onq8vP09fb3+Pn6/9oADAMBAAIRAxEAPwDmqXGKVcbhmnykMw2pigYwA0U2igRLbhDKN3TNaV5JbuoWJNpxWSDg09pSegxSaLjKysNYc0UmTRTJA0lFFAgFFFFAH//Z",
-     "thumb": "thumbs/5f94be512c098a90_t.webp",
-     "preview": "thumbs/5f94be512c098a90_p.webp"
+     "thumb": "thumbs/d400e1a279dd3e6d_t.webp",
+     "preview": "thumbs/d400e1a279dd3e6d_p.webp"
     }
    ]
   },
